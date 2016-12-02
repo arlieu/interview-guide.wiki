@@ -7,8 +7,8 @@ This repo is my guide for interview preparation. It consists of implementations,
 
 ## Data Structures
 
-### Linked Lists
-1. Singly Linked
+### [Linked Lists](https://github.com/arlieu/interview-prep/tree/master/data-structures/linked-lists)
+1. [Singly Linked](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)
 2. Doubly Linked
 
 ### [Stacks](https://github.com/arlieu/interview-prep/tree/master/data-structures/stacks)
