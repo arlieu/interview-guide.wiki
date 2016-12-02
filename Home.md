@@ -28,6 +28,8 @@ BST
 1. Adjacency Lists
 2. Adjacency Matrices
 
+-------------------------
+<br />
 ## Algorithms
 
 ### Sorting 
