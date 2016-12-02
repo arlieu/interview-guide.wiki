@@ -2,6 +2,9 @@
 
 This repo is my guide for interview preparation. It consists of implementations, complexity analyses, and interview questions I have come across. My implementations are done in Python for uniformity and convenience. However, the solutions that I provided to the interview questions are not necessarily done in Python. 
 
+--------------------------------
+<br />
+
 ## Data Structures
 
 ### Linked Lists
