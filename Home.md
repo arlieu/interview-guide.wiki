@@ -1,0 +1,51 @@
+# Interview Guide
+
+This repo consists of common data structures and algorithms and interview questions/solutions.
+
+## Data Structures
+
+### Linked Lists
+1. Singly Linked
+2. Doubly Linked
+
+### Stacks
+1. LIFO
+
+### Queues
+1. FIFO
+2. Dequeue
+3. Priority Queue
+
+### Trees
+Binary Tree
+BST
+
+### Hash Tables
+1. Open Addressing
+2. Separate Chaining
+
+### Graphs
+1. Adjacency Lists
+2. Adjacency Matrices
+
+## Algorithms
+
+### Sorting 
+
+**Bubblesort**
+1. Bubblesort
+**Simple Sorts**
+1. Insertion Sort
+2. Selection Sort
+**Efficient Sorts**
+1. Merge Sort 
+2. Quicksort
+3. Heapsort 
+**Distributed Sorts**
+1. Bucket Sort
+2. Counting Sort
+4. Radix Sort
+
+### Greedy 
+
+## Interview Questions and Solutions
