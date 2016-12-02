@@ -1,6 +1,6 @@
 # Interview Guide
 
-This repo consists of common data structures and algorithms and interview questions and solutions.
+This repo is my guide for interview preparation. It consists of implementations, complexity analyses, and interview questions I have come across. 
 
 ## Data Structures
 
