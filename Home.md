@@ -47,7 +47,7 @@ This repo is my guide for interview preparation. It consists of implementations,
 1. Insertion Sort
 2. Selection Sort
 
-**Efficient Sorts**
+**[Efficient Sorts](https://github.com/arlieu/interview-prep/tree/master/algorithms/sorting/efficient)**
 
 1. Merge Sort 
 2. Quicksort
