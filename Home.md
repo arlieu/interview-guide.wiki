@@ -49,8 +49,8 @@ This repo is my guide for interview preparation. It consists of implementations,
 
 **[Efficient Sorts](https://github.com/arlieu/interview-prep/tree/master/algorithms/sorting/efficient)**
 
-1. Merge Sort 
-2. Quicksort
+1. [Merge Sort](https://github.com/arlieu/interview-prep/blob/master/algorithms/sorting/efficient/merge-sort.py)
+2. [Quicksort](https://github.com/arlieu/interview-prep/blob/master/algorithms/sorting/efficient/quick-sort.py)
 3. Heapsort 
 
 **Distributed Sorts**
