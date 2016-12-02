@@ -17,8 +17,8 @@ This repo consists of common data structures and algorithms and interview questi
 3. Priority Queue
 
 ### Trees
-Binary Tree
-BST
+1. Binary Tree
+2. BST
 
 ### Hash Tables
 1. Open Addressing
@@ -30,24 +30,31 @@ BST
 
 -------------------------
 <br />
+
 ## Algorithms
 
 ### Sorting 
 
 **Bubblesort**
 1. Bubblesort
+
 **Simple Sorts**
 1. Insertion Sort
 2. Selection Sort
+
 **Efficient Sorts**
 1. Merge Sort 
 2. Quicksort
 3. Heapsort 
+
 **Distributed Sorts**
 1. Bucket Sort
 2. Counting Sort
-4. Radix Sort
+3. Radix Sort
 
 ### Greedy 
+
+----------------------------------
+<br />
 
 ## Interview Questions and Solutions
