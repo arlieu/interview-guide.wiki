@@ -11,11 +11,11 @@ This repo is my guide for interview preparation. It consists of implementations,
 1. Singly Linked
 2. Doubly Linked
 
-### Stacks
-1. LIFO
+### [Stacks](https://github.com/arlieu/interview-prep/tree/master/data-structures/stacks)
+1. [LIFO](https://github.com/arlieu/interview-prep/blob/master/data-structures/stacks/LIFO.py)
 
-### Queues
-1. FIFO
+### [Queues](https://github.com/arlieu/interview-prep/tree/master/data-structures/queues)
+1. [FIFO](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)
 2. Dequeue
 3. Priority Queue
 
