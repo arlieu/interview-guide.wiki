@@ -36,18 +36,22 @@ This repo is my guide for interview preparation. It consists of implementations,
 ### Sorting 
 
 **Bubblesort**
+
 1. Bubblesort
 
 **Simple Sorts**
+
 1. Insertion Sort
 2. Selection Sort
 
 **Efficient Sorts**
+
 1. Merge Sort 
 2. Quicksort
 3. Heapsort 
 
 **Distributed Sorts**
+
 1. Bucket Sort
 2. Counting Sort
 3. Radix Sort
