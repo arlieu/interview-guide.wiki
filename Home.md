@@ -16,7 +16,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### [Queues](https://github.com/arlieu/interview-prep/tree/master/data-structures/queues)
 1. [FIFO](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)
-2. Dequeue
+2. [Deque](https://github.com/arlieu/interview-guide/blob/master/data-structures/queues/deque.py)
 3. Priority Queue
 
 ### Trees
