@@ -20,8 +20,8 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 3. Priority Queue
 
 ### [Trees](https://github.com/arlieu/interview-guide/tree/master/data-structures/trees)
-1. Binary Tree
-2. [BST](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)
+1. [BST](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)
+2. AVL Tree
 
 ### Hash Tables
 1. Open Addressing
