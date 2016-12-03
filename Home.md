@@ -5,7 +5,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 --------------------------------
 <br />
 
-## Data Structures
+## [Data Structures](https://github.com/arlieu/interview-guide/tree/master/data-structures)
 
 ### [Linked Lists](https://github.com/arlieu/interview-prep/tree/master/data-structures/linked-lists)
 1. [Singly Linked](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)
