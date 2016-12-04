@@ -25,7 +25,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 3. Red-Black
 
 ### [Hash Tables](https://github.com/arlieu/interview-guide/tree/master/data-structures/hash-tables)
-1. Open Addressing
+1. [Open Addressing](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/open-addressing)
 2. [Separate Chaining](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/separate-chaining.py)
 
 ### Graphs
