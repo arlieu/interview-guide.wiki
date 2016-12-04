@@ -22,6 +22,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 ### [Trees](https://github.com/arlieu/interview-guide/tree/master/data-structures/trees)
 1. [BST](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)
 2. AVL Tree
+3. Red-Black
 
 ### [Hash Tables](https://github.com/arlieu/interview-guide/tree/master/data-structures/hash-tables)
 1. Open Addressing
