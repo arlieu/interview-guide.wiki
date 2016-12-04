@@ -23,9 +23,9 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 1. [BST](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)
 2. AVL Tree
 
-### Hash Tables
+### [Hash Tables](https://github.com/arlieu/interview-guide/tree/master/data-structures/hash-tables)
 1. Open Addressing
-2. Separate Chaining
+2. [Separate Chaining](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/separate-chaining.py)
 
 ### Graphs
 1. Adjacency Lists
