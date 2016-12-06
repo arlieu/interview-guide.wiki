@@ -28,31 +28,6 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Adjacency List|code|notes|
 |Adjacency Matrix|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/graphs/adjacency-matrix.py)|notes|
 
-### [Linked Lists](https://github.com/arlieu/interview-prep/tree/master/data-structures/linked-lists)
-1. [Singly Linked](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)
-2. [Doubly Linked](https://github.com/arlieu/interview-guide/blob/master/data-structures/linked-lists/doubly-linked.py)
-
-### [Stacks](https://github.com/arlieu/interview-prep/tree/master/data-structures/stacks)
-1. [LIFO](https://github.com/arlieu/interview-prep/blob/master/data-structures/stacks/LIFO.py)
-
-### [Queues](https://github.com/arlieu/interview-prep/tree/master/data-structures/queues)
-1. [FIFO](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)
-2. [Deque](https://github.com/arlieu/interview-guide/blob/master/data-structures/queues/deque.py)
-3. Priority Queue
-
-### [Trees](https://github.com/arlieu/interview-guide/tree/master/data-structures/trees)
-1. [BST](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)
-2. AVL Tree
-3. Red-Black
-
-### [Hash Tables](https://github.com/arlieu/interview-guide/tree/master/data-structures/hash-tables)
-1. [Open Addressing](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/open-addressing)
-2. [Separate Chaining](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/separate-chaining.py)
-
-### [Graphs](https://github.com/arlieu/interview-guide/tree/master/data-structures/graphs)
-1. Adjacency List
-2. [Adjacency Matrix](https://github.com/arlieu/interview-guide/blob/master/data-structures/graphs/adjacency-matrix.py)
-
 -------------------------
 <br />
 
