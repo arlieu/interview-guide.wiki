@@ -50,7 +50,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Counting Sort|code|notes|
 |Radix Sort|code|notes|
 
-### Greedy 
+### Graphing
 
 |**Greedy**|||
 |:---|:---|:---|
