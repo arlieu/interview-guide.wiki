@@ -35,26 +35,20 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Sorting 
 
-**Bubblesort**
-
-1. Bubblesort
-
-**Simple Sorts**
-
-1. Insertion Sort
-2. Selection Sort
-
-**[Efficient Sorts](https://github.com/arlieu/interview-prep/tree/master/algorithms/sorting/efficient)**
-
-1. [Merge Sort](https://github.com/arlieu/interview-prep/blob/master/algorithms/sorting/efficient/merge-sort.py)
-2. [Quicksort](https://github.com/arlieu/interview-prep/blob/master/algorithms/sorting/efficient/quick-sort.py)
-3. Heapsort 
-
-**Distributed Sorts**
-
-1. Bucket Sort
-2. Counting Sort
-3. Radix Sort
+|**Bubblesorts**|||
+|:---|:---|:---|
+|Bubblesort|code|notes|
+|**Simpe Sorts**|||
+|Insertion Sort|code|notes|
+|Selection Sort|code|notes|
+|**Efficient Sorts**|||
+|Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge-sort.py)|notes|
+|Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quick-sort.py)|notes|
+|Heapsort|code|notes|
+|**Distributed Sorts**|||
+|Bucket Sort|code|notes|
+|Counting Sort|code|notes|
+|Radix Sort|code|notes|
 
 ### Greedy 
 
