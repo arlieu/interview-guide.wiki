@@ -1,4 +1,4 @@
-# Linked List
+# Linked Lists
 **Definition:** A linear collection of nodes in which each node links to the next node.
 
 ***
