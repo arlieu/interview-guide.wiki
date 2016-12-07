@@ -39,10 +39,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Sorting 
 
-|**Bubblesorts**|||
+|**[Bubblesorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)**|||
 |:---|:---|:---|
-|[Bubblesort](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|
-|**[Simpe Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#simple-sorts)**|||
+|Bubblesort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|
+|**[Simple Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#simple-sorts)**|||
 |Insertion Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/insertion-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#insertion-sort)|
 |Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#selection-sort)|
 |**Efficient Sorts**|||
