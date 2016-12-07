@@ -15,9 +15,7 @@ Each node has a single pointer to the next node.
 * Need linked list and memory is a concern
   * Requires less memory than doubly linked list
 
-### Complexity:
-
-**Time**
+### Time Complexity:
 
 ||Average|Worst|
 |:---|:---|:---|
@@ -25,11 +23,6 @@ Each node has a single pointer to the next node.
 |**Search**|θ(n)|O(n)|
 |**Insertion**|θ(1)|O(1)|
 |**Deletion**|θ(1)|O(1)|
-
-**Space**
-|Worst|
-|:---|
-|O(n)|
 
 ***
 
@@ -43,9 +36,7 @@ Each node has two pointers, one to the previous node and one to the next node.
 * Unknown number of elements
 * No need for random access
 
-### Complexity:
-
-**Time**
+### Time Complexity:
 
 ||Average|Worst|
 |:---|:---|:---|
@@ -53,8 +44,3 @@ Each node has two pointers, one to the previous node and one to the next node.
 |**Search**|θ(n)|O(n)|
 |**Insertion**|θ(1)|O(1)|
 |**Deletion**|θ(1)|O(1)|
-
-**Space**
-|Worst|
-|:---|
-|O(n)|
