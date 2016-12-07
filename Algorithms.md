@@ -64,23 +64,24 @@ A stable, divide-and-conquer sorting algorithm. An array of size n is divided in
 
 **When to Use:**
 * Require a stable sort
-  * [[5, 2], [5, 1], [3, 0], [10, 11]] => [[3, 0], [5, 2], [5, 1], [10, 11]]
+  * [\[5, 2], [5, 1], [3, 0], [10, 11]] => [[3, 0], [5, 2], [5, 1], [10, 11]\]
     * Stability means that the order among elements of the same comparison value is maintained
     * Notice that [5, 1] comes after [5, 2] in the resulting array
 * Need guarenteed O(nlog(n)) 
-
-<br/>
 
 **Complexity:**
 
 ||Time|Space|
 |:---|:---|:---|
-|**Best**|Ω(n<sup>2</sup>)||
-|**Average**|θ(n<sup>2</sup>)||
-|**Worst**|O(n<sup>2</sup>)|O(1)|
+|**Best**|Ω(nlog(n))||
+|**Average**|θ(nlog(n))||
+|**Worst**|O(nlog(n))|O(n)|
 
+<br/>
 
 ### Quicksort
+
+<br/>
 
 ### Heapsort
 
