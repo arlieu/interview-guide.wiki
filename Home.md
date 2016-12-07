@@ -41,10 +41,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**Bubblesorts**|||
 |:---|:---|:---|
-|Bubblesort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|notes|
+|Bubblesort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|
 |**Simpe Sorts**|||
-|Insertion Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/insertion-sort.py)|notes|
-|Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection-sort.py)|notes|
+|Insertion Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/insertion-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#insertion-sort)|
+|Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#selection-sort)|
 |**Efficient Sorts**|||
 |Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge-sort.py)|notes|
 |Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quick-sort.py)|notes|
