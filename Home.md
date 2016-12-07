@@ -2,8 +2,10 @@
 
 This repo is my guide for interview preparation. Feel free to use it as you see fit. It consists of common data structure and algorithm implementations, complexity analyses, and interview questions I have come across. My implementations are done in Python for uniformity and convenience. However, the solutions that I provided to the interview questions are not necessarily done in Python. 
 
---------------------------------
 <br />
+
+--------------------------------
+
 
 ## Data Structures
 
@@ -28,8 +30,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Adjacency List|code|notes|
 |Adjacency Matrix|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/graphs/adjacency-matrix.py)|notes|
 
--------------------------
 <br />
+
+-------------------------
+
 
 ## Algorithms
 
@@ -57,7 +61,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Bellman-Ford|code|notes|
 |Dijkstra|code|notes|
 |Kruskal|code|notes|
-----------------------------------
+
 <br />
+
+----------------------------------
+
 
 ## Interview Questions and Solutions
