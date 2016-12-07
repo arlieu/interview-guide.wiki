@@ -27,7 +27,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Open Addressing|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/open-addressing)|notes|
 |Separate Chaining|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/hash-tables/separate-chaining.py)|notes|
 |**Graphs**|||
-|Adjacency List|code|notes|
+|Adjacency List|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/graphs/adjacency-list.py)|notes|
 |Adjacency Matrix|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/graphs/adjacency-matrix.py)|notes|
 
 <br />
