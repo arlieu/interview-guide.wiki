@@ -107,4 +107,25 @@ Elements can be inserted and removed from both the front and back of this type o
 |**Search**|θ(n)|O(n)|
 |**Insertion**|θ(1)|O(1)|
 |**Deletion**|θ(1)|O(1)|
+
+<br/>
+
+## Priority Queue
+Similar to a queue, except elements are assigned priorities, and these priorities determine the element's position in the queue. A priority queue is typically implemented with a min or max heap.
+
+### When to Use:
+* Event-driven scheduling
+* Data compression 
+* Graphing algorithms (Dijkstra, Prim)
+* Bandwidth management
+
+### Time Complexity:
+
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|θ(1)|O(1)|
+|**Search**|θ(n)|O(n)|
+|**Insertion**|θ(nlog(n))|O(nlog(n))|
+|**Deletion**|θ(nlog(n))|O(nlog(n))|
+
 <br/>
