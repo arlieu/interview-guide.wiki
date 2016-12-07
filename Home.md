@@ -18,7 +18,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |**[Queues](https://github.com/arlieu/interview-guide/wiki/Data-Structures#queues)**|||
 |FIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#fifo)|
 |Deque|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/queues/deque.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#deque)|
-|Priority Queue|code|notes|
+|Priority Queue|code|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#priority-queue)|
 |**Trees**|||
 |BST|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)|notes|
 |AVL|code|notes|
