@@ -9,7 +9,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**Linked Lists**|||
 |:---|:---|:---|
-|Singly Linked|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)|[notes](#Singly Linked)|
+|Singly Linked|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#singly-linked-list)|
 |Doubly Loinked|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/linked-lists/doubly-linked.py)|notes|
 |**Stacks**|||
 |LIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/stacks/LIFO.py)|notes|
