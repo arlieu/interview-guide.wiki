@@ -7,15 +7,15 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ## Data Structures
 
-|**Linked Lists**|||
+|**[Linked Lists](https://github.com/arlieu/interview-guide/wiki/Data-Structures#linked-lists)**|||
 |:---|:---|:---|
 |Singly Linked|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/linked-lists/singly-linked.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#singly-linked-list)|
-|Doubly Loinked|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/linked-lists/doubly-linked.py)|notes|
-|**Stacks**|||
-|LIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/stacks/LIFO.py)|notes|
-|**Queues**|||
-|FIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)|notes|
-|Deque|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/queues/deque.py)|notes|
+|Doubly Loinked|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/linked-lists/doubly-linked.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#doubly-linked-list)|
+|**[Stacks](https://github.com/arlieu/interview-guide/wiki/Data-Structures#stacks)**|||
+|LIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/stacks/LIFO.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#stacks)|
+|**[Queues](https://github.com/arlieu/interview-guide/wiki/Data-Structures#queues)**|||
+|FIFO|[code](https://github.com/arlieu/interview-prep/blob/master/data-structures/queues/FIFO.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#fifo)|
+|Deque|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/queues/deque.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#deque)|
 |Priority Queue|code|notes|
 |**Trees**|||
 |BST|[code](https://github.com/arlieu/interview-guide/blob/master/data-structures/trees/bst.py)|notes|
