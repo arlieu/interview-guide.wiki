@@ -60,7 +60,7 @@ Finds the minimum element in the array and swaps it with the current position, w
 **Definition:** On average these algorithms perform in θ(nlog(n)), making them practical for most cases.
 
 ### Merge Sort
-A stable, divide andconquer sorting algorithm. An array of size n is divided into n sublists containing 1 element. Adjacent elements are merged into sorted order, effectively halving the number of sublists and doubling each sublists' size for every merge until only one sorted list is left. 
+A stable, divide and conquer sorting algorithm. An array of size n is divided into n sublists, each containing 1 element. The sublists are paired and merged into new sorted sublists, effectively halving the number of sublists and doubling each sublists' size. The sublists continue to pair and merge until only one sorted list is left. 
 
 **When to Use:**
 * Require a stable sort
@@ -116,13 +116,13 @@ Same as an insertion sort, except the maximum value is found using a heap instea
 <br/>
 
 ## Distribution Sorts
-**Definition:** 
+**Definition:** Relies on the properties of the data structures' used to contain the elements. Elements are not compared amongst each other, rather their data structures are compiled into the output.
 
 ### Bucket Sort
-
+Elements are distributed among an array of buckets, and each filled bucket is then sorted. In sequential order, each filled bucket's contents are output to the original array.  
 
 **When to Use:**
-* 
+* Data is uniformly distributed
 
 **Complexity:**
 
