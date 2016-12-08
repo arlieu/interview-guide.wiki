@@ -60,13 +60,13 @@ Finds the minimum element in the array and swaps it with the current position, w
 **Definition:** On average these algorithms perform in θ(nlog(n)), making them practical for most cases.
 
 ### Merge Sort
-A stable, divide-and-conquer sorting algorithm. An array of size n is divided into n sublists containing 1 element. Adjacent elements are merged into sorted order, effectively halving the number of sublists and doubling each sublists' size for every merge until only one list is left. 
+A stable, divide andconquer sorting algorithm. An array of size n is divided into n sublists containing 1 element. Adjacent elements are merged into sorted order, effectively halving the number of sublists and doubling each sublists' size for every merge until only one sorted list is left. 
 
 **When to Use:**
 * Require a stable sort
   * [\[5, 2], [5, 1], [3, 0], [10, 11]] => [[3, 0], [5, 2], [5, 1], [10, 11]\]
     * Stability means that the order among elements of the same comparison value is maintained
-    * Notice that [5, 1] comes after [5, 2] in the resulting array
+    * Notice that [5, 1] comes after [5, 2] ([5, 2], [5, 1] instead of [5, 1], [5, 2]) in the resulting array
 * Need guarenteed O(nlog(n)) 
 
 **Complexity:**
@@ -80,6 +80,20 @@ A stable, divide-and-conquer sorting algorithm. An array of size n is divided in
 <br/>
 
 ### Quicksort
+The most popular efficient sorting algorithm, which applies a divide and conquer methodology. A pivot position is selected in an array, and elements less than the value at the pivot are ordered before the pivot, while elements greater than the value at the pivot are ordered after the pivot. That pivot is now in its final position. This is done recursively for each subarray that is created to the left and right of the previous pivots until every pivot is in its final position. 
+
+**When to Use:**
+* Do not require stable sort
+* Average case is priority (average case will beat both merge sort and heapsort)
+* Require in-place sorting
+
+**Complexity:**
+
+||Time|Space|
+|:---|:---|:---|
+|**Best**|Ω(nlog(n))||
+|**Average**|θ(nlog(n))||
+|**Worst**|O(n<sup>2</sup>)|O(1)|
 
 <br/>
 
