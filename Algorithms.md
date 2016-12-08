@@ -98,6 +98,20 @@ The most popular efficient sorting algorithm, which applies a divide and conquer
 <br/>
 
 ### Heapsort
+Same as an insertion sort, except the maximum value is found using a heap instead of an linear search. An array is splity into an unsorted region and a sorted region, and a heap is constructed from the elements of the unsorted region. The maximum value of the unsorted region is found and placed into the sorted region, and this is done until every element is in the sorted region (O(n)). The heap improves on the search time for finding the maximum value in the unsorted data to O(log(n)).  
+
+**When to Use:**
+* Do not require stable sort
+* Worst case is priority
+* Require in-place sorting
+
+**Complexity:**
+
+||Time|Space|
+|:---|:---|:---|
+|**Best**|Ω(nlog(n))||
+|**Average**|θ(nlog(n))||
+|**Worst**|O(nlog(n))|O(1)|
 
 ***
 
