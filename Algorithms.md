@@ -113,6 +113,57 @@ Same as an insertion sort, except the maximum value is found using a heap instea
 |**Average**|θ(nlog(n))||
 |**Worst**|O(nlog(n))|O(1)|
 
+<br/>
+
+## Distribution Sorts
+**Definition:** 
+
+### Bucket Sort
+
+
+**When to Use:**
+* 
+
+**Complexity:**
+
+||Time|Space|
+|:---|:---|:---|
+|**Best**|Ω(n+k)||
+|**Average**|θ(n+k)||
+|**Worst**|O(n<sup>2</sup>)|O(1)|
+
+<br/>
+
+### Counting Sort
+
+
+**When to Use:**
+* 
+
+**Complexity:**
+
+||Time|Space|
+|:---|:---|:---|
+|**Best**|Ω(n+k)||
+|**Average**|θ(n+k)||
+|**Worst**|O(n+k)|O(k)|
+
+<br/>
+
+### Radix Sort
+
+
+**When to Use:**
+* 
+
+**Complexity:**
+
+||Time|Space|
+|:---|:---|:---|
+|**Best**|Ω(nk)||
+|**Average**|θ(nk)||
+|**Worst**|O(nk)|O(k)|
+
 ***
 
 <br/>
