@@ -49,7 +49,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#merge-sort)|
 |Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quick-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
 |Heapsort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#heapsort)|
-|**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms/_edit#distributed-sorts)**|||
+|**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#distribution-sorts)**|||
 |Bucket Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/_edit#bucket-sort)|
 |Counting Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/_edit#counting-sort)|
 |Radix Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/_edit#radix-sort)|
