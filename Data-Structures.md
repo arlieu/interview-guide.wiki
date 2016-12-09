@@ -44,7 +44,9 @@ Each node has two pointers, one to the previous node and one to the next node.
 |**Search**|θ(n)|O(n)|
 |**Insertion**|θ(1)|O(1)|
 |**Deletion**|θ(1)|O(1)|
+
 <br/>
+
 ***
 # Stacks
 **Definition:** An abstract data type that supports a last in, first out (LIFO) policy. A push method is used to add an element onto the stack and a pop method is used to remove the most recent element of the stack. 
@@ -64,7 +66,9 @@ Each node has two pointers, one to the previous node and one to the next node.
 |**Search**|θ(n)|O(n)|
 |**Insertion**|θ(1)|O(1)|
 |**Deletion**|θ(1)|O(1)|
+
 <br/>
+
 ***
 # Queues
 **Definition:** Elements within this abstract data type are ordered by a specified principle. An enqueue method adds an element to the back of the queue, while a dequeue method removes an element from the front of the queue. 
@@ -129,3 +133,58 @@ Similar to a queue, except elements are assigned priorities, and these prioritie
 |**Deletion**|θ(nlog(n))|O(nlog(n))|
 
 <br/>
+
+***
+# Trees
+**Definition:** A hierarchical structure of parent-child relationships between nodes. Each parent will one level higher on the structure than its children, respectively. Trees are non-cyclic but may be linear. 
+
+<br/>
+
+## BST
+Ordered upon the principle that a node's left child must have a value less than the parent's value and its right child must have a value greater than the parent's value. It is common for repeated nodes to be disallowed; however, in the case of a BST which allows repeated nodes, either the left child condition or the right child condition can be modified to handle equal values. 
+
+### When to Use:
+* Goal of average case of log(n) for all operations
+* Need memory efficient solution to storing data
+* Expression evaluation
+* Data compression
+
+### Time Complexity:
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|θ(log(n))|O(n)|
+|**Search**|θ(log(n))|O(n)|
+|**Insertion**|θ(log(n))|O(n)|
+|**Deletion**|θ(log(n))|O(n)|
+
+<br/>
+
+## AVL
+
+### When to Use:
+
+### Time Complexity:
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|θ(log(n))|O(log(n))|
+|**Search**|θ(log(n))|O(log(n))|
+|**Insertion**|θ(log(n))|O(log(n))|
+|**Deletion**|θ(log(n))|O(log(n))|
+
+<br/>
+
+## Red-Black
+
+### When to Use:
+
+### Time Complexity: 
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|θ(log(n))|O(log(n))|
+|**Search**|θ(log(n))|O(log(n))|
+|**Insertion**|θ(log(n))|O(log(n))|
+|**Deletion**|θ(log(n))|O(log(n))|
+
+<br/> 
+
+***
