@@ -155,7 +155,7 @@ Each element being sorted has an associated key, and each distinct key is counte
 Each significant position of an element is assigned an integer key. Starting with the least significant digit, the values are individually placed into buckets based on their integer key, and values placed in the same bucket maintain their original ordering (stable sort). This process is repeated until the last significant position is grouped into a bucket. 
 
 **When to Use:**
-* When number of significant digits in the greatest number, k, is less than the number of keys. 
+* Number of significant digits in the greatest number, k, is less than the number of keys. 
 
 **Complexity:**
 
