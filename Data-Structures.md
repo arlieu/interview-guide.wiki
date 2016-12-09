@@ -160,8 +160,14 @@ Ordered upon the principle that a node's left child must have a value less than 
 <br/>
 
 ## AVL
+Self-balancing binary search tree in which the difference in height between left and right subtrees cannot exceed one for all nodes. If a node is inserted or deleted such that the height condition is violated, an AVL tree will reorder itself to meet its height conditions and standard BST conditions. 
 
 ### When to Use:
+* Lookup time is priority
+  * Fastest of the trees in terms of lookup time
+* Not concerned with insertion and deletion times
+  * Slow insertions and deletions due to strict height requirements
+  * Requires rebalancing often
 
 ### Time Complexity:
 ||Average|Worst|
