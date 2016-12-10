@@ -293,11 +293,8 @@ Each position in the hash table contains a bucket of some sort (linked list, bin
 ### When to Use:
 * 
 
-### Space Complexity:
+### Complexity:
 
-||Worst|
-|:---|:---|
-|**Access**|O()|
-|**Search**|O()|
-|**Insertion**|O()|
-|**Deletion**|O()|
+||Add Vertex|Add Edge|Remove Vertex|Remove Edge|Search|Space|
+|:---|:---|:---|:---|:---|:---|:---|
+|**Worst**|O(V<sup>2</sup>)|O(1)|O(V<sup>2</sup>)|O(1)|O(1)|O(V<sup>2</sup>)|
