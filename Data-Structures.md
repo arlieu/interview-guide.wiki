@@ -209,6 +209,7 @@ Self balancing binary search tree with each node being assigned a color, either 
 * Size of hash table is prime at initialization and upon resizing
 * Values are evenly distributed
 * Hash function minimizes the number of collisions (keys hashing to same index)  
+In the event of a collision, either open addressing or separate chaining can be used to resolve the collision. 
 
 <br/>
 
