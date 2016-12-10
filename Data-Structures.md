@@ -135,6 +135,7 @@ Similar to a queue, except elements are assigned priorities, and these prioritie
 <br/>
 
 ***
+
 # Trees
 **Definition:** A hierarchical structure of parent-child relationships between nodes. Each parent will one level higher on the structure than its children, respectively. Trees are non-cyclic but may be linear. 
 
@@ -198,6 +199,48 @@ Self balancing binary search tree with each node being assigned a color, either 
 |**Search**|θ(log(n))|O(log(n))|
 |**Insertion**|θ(log(n))|O(log(n))|
 |**Deletion**|θ(log(n))|O(log(n))|
+
+<br/> 
+
+***
+
+# Hash Tables
+**Definition:** An associative structure with mappings between keys and values. A hash function is used on a key to compute an index for a given value. Ideally, hash tables have the following properties:
+* Size of hash table is prime at initialization and upon resizing
+* Values are evenly distributed
+* Hash function minimizes the number of collisions (keys hashing to same index)  
+
+<br/>
+
+## Open Addressing
+
+
+### When to Use:
+*
+
+### Time Complexity:
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|N/A|N/A|
+|**Search**|θ(1)|O(1)|
+|**Insertion**|θ(1)|O(1)|
+|**Deletion**|θ(1)|O(1)|
+
+<br/>
+
+## Separate Chaining
+
+
+### When to Use:
+* 
+
+### Time Complexity:
+||Average|Worst|
+|:---|:---|:---|
+|**Access**|N/A|N/A|
+|**Search**|θ(1)|O(1)|
+|**Insertion**|θ(1)|O(1)|
+|**Deletion**|θ(1)|O(1)|
 
 <br/> 
 
