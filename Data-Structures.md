@@ -180,9 +180,17 @@ Self-balancing binary search tree in which the difference in height between left
 <br/>
 
 ## Red-Black
+Self balancing binary search tree with each node being assigned a color, either red or black. It is similar to an AVL tree; however, balancing is not as rigid (the farthest leaf from the root can be up to twice as far as the nearest leaf from the root) and reorganizing the tree is done in a more efficient manner. The following are the requirements for a red-black tree:
+1. Nodes are either red or black
+2. Root node is black
+3. Leaves are black
+4. Red nodes have black children
+5. The number of black nodes between any node and its leaves is the same 
 
 ### When to Use:
-
+* Guaranteed O(log(n)) for all operations
+* Balance between fast look ups and efficient insertions and deletions
+ 
 ### Time Complexity: 
 ||Average|Worst|
 |:---|:---|:---|
