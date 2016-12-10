@@ -226,7 +226,7 @@ In **linear probing** the interval of the probe is fixed at a constant value, so
 
 In **quadratic probing** the interval of the probe is incremented linearly and then squared, so if the constant was set to 1 and a collision occurred at position i, then the probe would follow the sequence i+1<sup>2</sup>, i+2<sup>2</sup>, i+3<sup>2</sup>, ..., i+n<sup>2</sup>, until an open position was found.
 
-In ** double hashing** the interval of the probe is fixed at a constant value and run through a second hash function. The resulting value is added to the initial index in which the collision occurred, so if the constant was set to 1 and there is a second hash function H<sub>2</sub>(x), then the probe would follow the sequence i+H<sub>2</sub>(1), i+H<sub>2</sub>(2), i+H<sub>2</sub>(3), ..., i+H<sub>2</sub>(n), until an open position was found.  
+In **double hashing** the interval of the probe is fixed at a constant value and run through a second hash function. The resulting value is added to the initial index in which the collision occurred, so if the constant was set to 1 and there is a second hash function H<sub>2</sub>(x), then the probe would follow the sequence i+H<sub>2</sub>(1), i+H<sub>2</sub>(2), i+H<sub>2</sub>(3), ..., i+H<sub>2</sub>(n), until an open position was found.  
 
 ### When to Use:
 * Fast look ups
@@ -246,7 +246,7 @@ In ** double hashing** the interval of the probe is fixed at a constant value an
 <br/>
 
 ## Separate Chaining
-
+Each position in the hash table contains a bucket of some sort (linked list, binary trees). Whenever a collision occurs, the value is inserted into that bucket. If multiple values are contained in a bucket and the index for that bucket is called, then that data structures find method must be invoked. Typically, only one value should be associated with each bucket, and three values at upper limit; otherwise, the average case for lookup times will approach nearer to θ(n). 
 
 ### When to Use:
 * Fast look ups
