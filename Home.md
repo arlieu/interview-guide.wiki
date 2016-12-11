@@ -50,7 +50,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quick-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
 |Heapsort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/heapsort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#heapsort)|
 |**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#distribution-sorts)**|||
-|Bucket Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
+|Bucket Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/bucket-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
 |Counting Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#counting-sort)|
 |Radix Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#radix-sort)|
 
