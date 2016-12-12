@@ -176,6 +176,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 ### Bellman-Ford Algorithm
 
 **When to Use:**
+
 *
 
 **Complexity:**
@@ -185,6 +186,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 ### Dijkstra's Algorithm
 
 **When to Use:**
+
 *
 
 **Complexity:**
@@ -194,6 +196,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 ### Kruskal's Algorithm
 
 **When to Use:**
+
 *
 
 **Complexity:**
@@ -203,6 +206,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 ### Prim's Algorithm
 
 **When to Use:**
+
 *
 
 **Complexity:**
