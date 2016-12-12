@@ -171,19 +171,26 @@ Each significant position of an element is assigned an integer key. Starting wit
 
 # Graphing
 
-## Bellman-Ford Algorithm
+## Greedy 
+
+### Bellman-Ford Algorithm
 
 
 <br/>
 
-## Dijkstra's Algorithm
+### Dijkstra's Algorithm
 
 
 <br/>
 
-## Kruskal's Algorithm
+### Kruskal's Algorithm
 
 
 <br/>
 
-## Prim's Algorithm
+### Prim's Algorithm
+
+
+<br/>
+
+## Backtracking
