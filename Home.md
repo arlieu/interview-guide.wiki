@@ -58,9 +58,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**Greedy**|||
 |:---|:---|:---|
-|Bellman-Ford|code|notes|
-|Dijkstra|code|notes|
-|Kruskal|code|notes|
+|Bellman-Ford Algorithm|code|notes|
+|Dijkstra's Algorithm|code|notes|
+|Kruskal's Algorithm|code|notes|
+|Prim's Algorithm|code|notes|
 
 <br />
 
