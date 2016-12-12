@@ -62,6 +62,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Dijkstra's Algorithm|code|notes|
 |Kruskal's Algorithm|code|notes|
 |Prim's Algorithm|code|notes|
+|**[Backtracking](https://github.com/arlieu/interview-guide/wiki/Algorithms#backtracking)**|||
 
 <br />
 
