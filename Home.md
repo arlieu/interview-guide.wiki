@@ -56,7 +56,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Graphing
 
-|**Greedy**|||
+|**[Greedy](https://github.com/arlieu/interview-guide/wiki/Algorithms#greedy)**|||
 |:---|:---|:---|
 |Bellman-Ford Algorithm|code|notes|
 |Dijkstra's Algorithm|code|notes|
