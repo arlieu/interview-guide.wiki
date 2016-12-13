@@ -58,7 +58,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**[Greedy](https://github.com/arlieu/interview-guide/wiki/Algorithms#greedy)**|||
 |:---|:---|:---|
-|Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/greedy/dijkstra.py)|notes|
+|Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/greedy/dijkstra.py)|notes|
 |Kruskal's Algorithm|code|notes|
 |Prim's Algorithm|code|notes|
 |**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#dynamic-programming)**|||
