@@ -61,7 +61,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Dijkstra's Algorithm|code|notes|
 |Kruskal's Algorithm|code|notes|
 |Prim's Algorithm|code|notes|
-|**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#backtracking)**|||
+|**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#dynamic-programming)**|||
 |Bellman-Ford Algorithm|code|notes|
 
 <br />
