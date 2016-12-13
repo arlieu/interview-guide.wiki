@@ -52,7 +52,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#distribution-sorts)**|||
 |Bucket Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/bucket-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
 |Counting Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/counting-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#counting-sort)|
-|Radix Sort|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#radix-sort)|
+|Radix Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/radix-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#radix-sort)|
 
 ### Graphing
 
