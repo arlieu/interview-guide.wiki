@@ -1,7 +1,3 @@
-#Questions
+# Coding 
 
-## Coding Questions
-
-## Theory/Technology Questions
-
-## Solutions
+# Theory/Technology
