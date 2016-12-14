@@ -77,7 +77,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |:---|:---|:---|
 |Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/balanced-delimiters.py)|notes|
 |First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/first-repeating-character.py)|notes|
-|Add Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/add-reversed-linked-list.py)|notes|
+|Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/add-reversed-linked-list.py)|notes|
 |**Medium**|||
 ||code|notes|
 ||code|notes|
