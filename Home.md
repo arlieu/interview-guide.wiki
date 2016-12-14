@@ -69,4 +69,22 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 ----------------------------------
 
 
-## Interview Questions and Solutions
+## Interview Q&A
+
+### Coding
+
+|**Easy**|||
+|:---|:---|:---|
+|Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/greedy/dijkstra.py)|notes|
+|First Repeating Character|code|notes|
+|Add Linked Lists|code|notes|
+|**Medium**|||
+||code|notes|
+||code|notes|
+||code|notes|
+|**Hard**|||
+||code|notes|
+||code|notes|
+||code|notes|
+
+### Theory/Technology
