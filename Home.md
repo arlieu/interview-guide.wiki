@@ -81,10 +81,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/rectangle-overlap.cpp)|notes|
 |**Medium**|||
 |NxN Board Game|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/nxn-board-game.py)|notes|
-||code|notes|
+|Longest Palindromic Substring|code|notes|
 ||code|notes|
 |**Hard**|||
-||code|notes|
+|Kth Closest Point|code|notes|
 ||code|notes|
 ||code|notes|
 
