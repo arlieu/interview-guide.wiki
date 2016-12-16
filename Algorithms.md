@@ -66,8 +66,8 @@ A stable, divide and conquer sorting algorithm. An array of size n is divided in
 * Require a stable sort
   * [\[5, 2], [5, 1], [3, 0], [10, 11]] => [[3, 0], [5, 2], [5, 1], [10, 11]\]
     * Stability means that the order among elements of the same comparison value is maintained
-    * Notice that [5, 1] comes after [5, 2] ([5, 2], [5, 1] instead of [5, 1], [5, 2]) in the resulting array
-* Need guarenteed O(nlog(n)) 
+    * Notice that [5, 1] comes after [5, 2] \([5, 2], [5, 1] instead of [5, 1], [5, 2]) in the resulting array
+* Need guaranteed O(nlog(n)) 
 
 **Complexity:**
 
