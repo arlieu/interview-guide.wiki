@@ -115,7 +115,7 @@ Elements can be inserted and removed from both the front and back of this type o
 <br/>
 
 ## Priority Queue
-Similar to a queue, except elements are assigned priorities, and these priorities determine the element's position in the queue. A priority queue is typically implemented with a min or max heap.
+Similar to a standard FIFO queue, except elements are assigned priorities, and these priorities determine the element's position in the queue. A priority queue is typically implemented with a min or max heap.
 
 ### When to Use:
 * Event-driven scheduling
