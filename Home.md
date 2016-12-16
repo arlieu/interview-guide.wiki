@@ -80,7 +80,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/add-reversed-linked-list.py)|notes|
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/rectangle-overlap.cpp)|notes|
 |**Medium**|||
-||code|notes|
+|NxN Board Game|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/nxn-board-game.py)|notes|
 ||code|notes|
 ||code|notes|
 |**Hard**|||
