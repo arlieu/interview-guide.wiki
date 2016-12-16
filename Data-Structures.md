@@ -137,7 +137,7 @@ Similar to a standard FIFO queue, except elements are assigned priorities, and t
 ***
 
 # Trees
-**Definition:** A hierarchical structure of parent-child relationships between nodes. Each parent will one level higher on the structure than its children, respectively. Trees are non-cyclic but may be linear. 
+**Definition:** A hierarchical structure of parent-child relationships between nodes. Each parent will be one level higher on the structure than its children, respectively. Trees are non-cyclic but may be linear. 
 
 <br/>
 
