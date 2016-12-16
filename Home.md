@@ -81,7 +81,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/rectangle-overlap.cpp)|notes|
 |**Medium**|||
 |NxN Board Game|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/nxn-board-game.py)|notes|
-|Longest Palindromic Substring|code|notes|
+|Longest Palindrome|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/longest-palindrome.cpp)|notes|
 ||code|notes|
 |**Hard**|||
 |Kth Closest Point|code|notes|
