@@ -247,7 +247,7 @@ In **double hashing** the interval of the probe is fixed at a constant value and
 <br/>
 
 ## Separate Chaining
-Each position in the hash table contains a bucket of some sort (linked list, binary trees). Whenever a collision occurs, the value is inserted into that bucket. If multiple values are contained in a bucket and the index for that bucket is called, then that data structures find method must be invoked. Typically, only one value should be associated with each bucket, and three values at upper limit; otherwise, the average case for lookup times will approach nearer to θ(n). 
+Each position in the hash table contains a bucket of some sort (linked list, binary tree). Whenever a collision occurs, the value is inserted into that bucket. If multiple values are contained in a bucket and the index for that bucket is called, then that data structures find method must be invoked. Typically, only one value should be associated with each bucket, and three values at upper limit; otherwise, the average case for lookup times will approach nearer to θ(n). 
 
 ### When to Use:
 * Fast look ups
