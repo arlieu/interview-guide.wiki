@@ -92,6 +92,12 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 ||code|notes|
 
 ### Brain Teasers
-
+|**Easy**||
+|:---|:--|
+|Sudoku Sub-Grid|[Problem](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#sudoku-sub-grid)|
+|10x10x10 Rubik's Cube|[Problem](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#10x10x10-rubiks-cube)|
+|**Medium**||
+|Three Wise Men|[Problem](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#three-wise-men-riddle)|
+|**Hard**||
 
 ### Theory/Technology
