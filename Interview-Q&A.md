@@ -44,19 +44,15 @@ Diagonally:
 **Explanation:**
 
 1. Find all of the possible combinations adding up to 15
-
-⋅⋅⋅ 1 + 9 + 5, 2 + 8 + 5, 3 + 7 + 5, 4 + 6 + 5 
-
+&nbsp;&nbsp;&nbsp;&nbsp;1 + 9 + 5, 2 + 8 + 5, 3 + 7 + 5, 4 + 6 + 5 
 2. Keep track of how many unique combinations each number can be apart of
-
-⋅⋅⋅ In the above example, 5 is used 4 times
-
+&nbsp;&nbsp;&nbsp;&nbsp;In the above example, 5 is used 4 times
 3. Note how many combinations each square requires
 
-⋅⋅⋅|3|2|3|
-⋅⋅⋅|:---|:---|:---|
-⋅⋅⋅|**2**|**4**|**2**|
-⋅⋅⋅|**3**|**2**|**3**|
+&nbsp;&nbsp;&nbsp;&nbsp;|3|2|3|
+&nbsp;&nbsp;&nbsp;&nbsp;|:---|:---|:---|
+&nbsp;&nbsp;&nbsp;&nbsp;|**2**|**4**|**2**|
+&nbsp;&nbsp;&nbsp;&nbsp;|**3**|**2**|**3**|
 
 
 ## Medium
