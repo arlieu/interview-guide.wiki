@@ -17,6 +17,8 @@
 ### Sudoku Sub-Grid
 Explain how you would fill in one 3x3 sub-grid in Sudoku algorithmically with each horizontal, vertical, and diagonal adding up to 15. 
 
+<br />
+
 **Example:**
 
 |a|b|c|
@@ -40,7 +42,9 @@ Diagonally:
 
 1. a + e + i = 15
 2. g + e + c = 15
- 
+
+<br /> 
+
 **Explanation:**
 
 1) Find all of the possible combinations adding up to 15
@@ -62,6 +66,7 @@ In the above example, 5 is used 4 times
 
 Since 5 can be used 4 times, it would be placed in the center cell
 
+<br />
 
 ## Medium
 
