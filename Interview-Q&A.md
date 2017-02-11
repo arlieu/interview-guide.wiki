@@ -68,8 +68,6 @@ Since 5 can be used 4 times, it would be placed in the center cell
 
 <br />
 
-***
-
 ### 10x10x10 Rubik's Cube 
 You have a 10x10x10 Rubik's Cube (composed of 1x1x1 cubes). The outside is painted red. How many cubes are painted red?
 
@@ -82,6 +80,44 @@ Do **NOT** try to count the cubes on the outside. That will be extremely difficu
 <br />
 
 ## Medium
+
+### Three Wise Men Riddle
+Three men are placed in a line, facing the same direction. Each of them is randomly given one hat to wear from a collection of 2 black hats and 3 white hats. The first man cannot see anyone's hat. The second man can only see the first man's hat. The third man can see both the first and the second man's hat. None of the men can see their own hat, and they are not allowed to speak to each other. As soon as a man knows his hat color, he will immediately announce it. After some time has passed, the first man declares that he has a white hat. He is correct. How did he know this?
+
+**Solution:**
+
+1) List out all possible combinations
+
+|W|W|W|
+|:---|:---|:---|
+|W|W|B|
+|W|B|W|
+|B|W|W|
+|W|B|B|
+|B|W|B|
+|B|B|W|
+
+2) Looking from the perspective of the third man, the last solution can be eliminated because if the first two men were wearing black hats, he would have known his hat was white. 
+
+|W|W|W|
+|:---|:---|:---|
+|W|W|B|
+|W|B|W|
+|B|W|W|
+|W|B|B|
+|B|W|B|
+
+3) If we take the perspective of the second man, we know that between us and the first man, one of us must have a black hat and one of us must have a white; otherwise the third man would have known his hat color. If the first man was wearing a black hat, than our hat must be white, so we would have known our hat color. Therefore, we can eliminate any solution with the first man having a black hat. 
+
+|W|W|W|
+|:---|:---|:---|
+|W|W|B|
+|W|B|W|
+|W|B|B|
+
+4) The only solutions left all have the first man wearing the white hat; therefore, the first man can conclude hat he has the white hat.
+
+<br />
 
 ## Hard
 
