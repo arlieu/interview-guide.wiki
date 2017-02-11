@@ -46,6 +46,7 @@ Diagonally:
 1) Find all of the possible combinations adding up to 15
 
 1 + 9 + 5, 2 + 8 + 5, 3 + 7 + 5, 4 + 6 + 5 
+
 2) Keep track of how many unique combinations each number can be apart of
 
 In the above example, 5 is used 4 times
@@ -56,6 +57,10 @@ In the above example, 5 is used 4 times
 |:---|:---|:---|
 |**2**|**4**|**2**|
 |**3**|**2**|**3**|
+
+4) Fill in each square according to how many times each number can be used
+
+Since 5 can be used 4 times, it would be placed in the center cell
 
 
 ## Medium
