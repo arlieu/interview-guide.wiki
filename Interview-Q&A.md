@@ -84,6 +84,8 @@ Do **NOT** try to count the cubes on the outside. That will be extremely difficu
 ### Three Wise Men Riddle
 Three men are placed in a line, facing the same direction. Each of them is randomly given one hat to wear from a collection of 2 black hats and 3 white hats. The first man cannot see anyone's hat. The second man can only see the first man's hat. The third man can see both the first and the second man's hat. None of the men can see their own hat, and they are not allowed to speak to each other. As soon as a man knows his hat color, he will immediately announce it. After some time has passed, the first man declares that he has a white hat. He is correct. How did he know this?
 
+<br /> 
+
 **Solution:**
 
 1) List out all possible combinations
