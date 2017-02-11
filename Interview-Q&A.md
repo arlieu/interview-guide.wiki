@@ -90,30 +90,30 @@ Three men are placed in a line, facing the same direction. Each of them is rando
 
 |W|W|W|
 |:---|:---|:---|
-|W|W|B|
-|W|B|W|
-|B|W|W|
-|W|B|B|
-|B|W|B|
-|B|B|W|
+|**W**|**W**|**B**|
+|**W**|**B**|**W**|
+|**B**|**W**|**W**|
+|**W**|**B**|**B**|
+|**B**|**W**|**B**|
+|**B**|**B**|**W**|
 
 2) Looking from the perspective of the third man, the last solution can be eliminated because if the first two men were wearing black hats, he would have known his hat was white. 
 
 |W|W|W|
 |:---|:---|:---|
-|W|W|B|
-|W|B|W|
-|B|W|W|
-|W|B|B|
-|B|W|B|
+|**W**|**W**|**B**|
+|**W**|**B**|**W**|
+|**B**|**W**|**W**|
+|**W**|**B**|**B**|
+|**B**|**W**|**B**|
 
 3) If we take the perspective of the second man, we know that between us and the first man, one of us must have a black hat and one of us must have a white; otherwise the third man would have known his hat color. If the first man was wearing a black hat, than our hat must be white, so we would have known our hat color. Therefore, we can eliminate any solution with the first man having a black hat. 
 
 |W|W|W|
 |:---|:---|:---|
-|W|W|B|
-|W|B|W|
-|W|B|B|
+|**W**|**W**|**B**|
+|**W**|**B**|**W**|
+|**W**|**B**|**B**|
 
 4) The only solutions left all have the first man wearing the white hat; therefore, the first man can conclude hat he has the white hat.
 
