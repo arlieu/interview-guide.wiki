@@ -19,10 +19,10 @@ Explain how you would fill in one 3x3 sub-grid in Sudoku algorithmically with ea
 
 **Example:**
 
-|a|b|c|
-|:---|:---|:---|
-|**d**|**e**|**f**|
-|**g**|**h**|**i**|
+|a|b|c| = 15
+|:---|:---|:---| 
+|**d**|**e**|**f**| = 15
+|**g**|**h**|**i**| = 15
  
 **Explanation:**
 1. Find all of the 
