@@ -68,6 +68,8 @@ Since 5 can be used 4 times, it would be placed in the center cell
 
 <br />
 
+***
+
 ### 10x10x10 Rubik's Cube 
 You have a 10x10x10 Rubik's Cube (composed of 1x1x1 cubes). The outside is painted red. How many cubes are painted red?
 
