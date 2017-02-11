@@ -18,6 +18,7 @@
 Explain how you would fill in one 3x3 sub-grid in Sudoku algorithmically with each horizontal, vertical, and diagonal adding up to 15. 
 
 **Example:**
+
 |a|b|c|
 |:---|:---|:---|
 |**d**|**e**|**f**|
