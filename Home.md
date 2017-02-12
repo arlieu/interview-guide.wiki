@@ -80,6 +80,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/add-reversed-linked-list.py)|notes|
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/rectangle-overlap.cpp)|notes|
 |Greatest Time|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/greatest-time.py)|notes|
+|Prime Numbers|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/prime-numbers.py)|notes|
 |**Medium**|||
 |NxN Board Game|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/nxn-board-game.py)|notes|
 |Longest Palindrome|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/longest-palindrome.cpp)|notes|
@@ -87,7 +88,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Iterative Inorder Traversal|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/iterative-inorder-tree-traversal.py)|notes|
 |Minimum Length Subarray|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/minimum-length-unsorted-subarray.py)|notes|
 |**Hard**|||
-|Kth Closest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
+|Kth Nearest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
 ||code|notes|
 ||code|notes|
 
