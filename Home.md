@@ -90,7 +90,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Linked List Palindrome|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/linked-list-palindrome.py)|notes|
 |**Hard**|||
 |Kth Nearest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
-||code|notes|
+|Shortest Path with Obstacle Avoidance|code|notes|
 ||code|notes|
 
 ### Brain Teasers
