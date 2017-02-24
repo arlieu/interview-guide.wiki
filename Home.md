@@ -47,7 +47,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#selection-sort)|
 |**[Efficient Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#efficient-sorts)**|||
 |Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#merge-sort)|
-|Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quicksort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
+|Quicksort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quicksort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
 |Heapsort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/heapsort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#heapsort)|
 |**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#distribution-sorts)**|||
 |Bucket Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/bucket_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
@@ -75,10 +75,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**Easy**|||
 |:---|:---|:---|
-|Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/balanced-delimiters.py)|notes|
-|First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/first-repeating-character.py)|notes|
-|Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/add-reversed-linked-list.py)|notes|
-|Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/rectangle-overlap.cpp)|notes|
+|Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/balanced-delimiters.py)|notes|
+|First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/first-repeating-character.py)|notes|
+|Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/add-reversed-linked-list.py)|notes|
+|Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/rectangle-overlap.cpp)|notes|
 |Greatest Time|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/greatest-time.py)|notes|
 |Prime Numbers|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/prime-numbers.py)|notes|
 |**Medium**|||
