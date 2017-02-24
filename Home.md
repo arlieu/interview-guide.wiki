@@ -43,16 +43,16 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |:---|:---|:---|
 |Bubblesort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|
 |**[Simple Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#simple-sorts)**|||
-|Insertion Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/insertion-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#insertion-sort)|
-|Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#selection-sort)|
+|Insertion Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/insertion_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#insertion-sort)|
+|Selection Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/simple/selection_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#selection-sort)|
 |**[Efficient Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#efficient-sorts)**|||
-|Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#merge-sort)|
-|Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quick-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
+|Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/merge_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#merge-sort)|
+|Quicksort Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/quicksort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#quicksort)|
 |Heapsort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/efficient/heapsort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#heapsort)|
 |**[Distribution Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#distribution-sorts)**|||
-|Bucket Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/bucket-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
-|Counting Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/counting-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#counting-sort)|
-|Radix Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/radix-sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#radix-sort)|
+|Bucket Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/bucket_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bucket-sort)|
+|Counting Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/counting_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#counting-sort)|
+|Radix Sort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/distributed/radix_sort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms/#radix-sort)|
 
 ### Graphing
 
