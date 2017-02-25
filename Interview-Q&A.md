@@ -8,11 +8,12 @@
 <br />
 
 **Example:**
-`(((foo))) => True
 
-((foo)(bar)) => True
+`(((foo))) => True`
 
-(((foo)(bar)) => False`
+`((foo)(bar)) => True`
+
+`(((foo)(bar)) => False`
 
 ## Medium 
 
