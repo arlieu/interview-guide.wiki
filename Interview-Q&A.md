@@ -4,7 +4,6 @@
 
 ### Balanced Delimiters
 **Problem Description:** Determine if a string contains balanced delimiters.
-
 <br />
 
 **Example:**
