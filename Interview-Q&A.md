@@ -9,7 +9,9 @@
 
 **Example:**
 `(((foo))) => True
+
 ((foo)(bar)) => True
+
 (((foo)(bar)) => False`
 
 ## Medium 
