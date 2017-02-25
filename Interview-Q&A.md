@@ -31,7 +31,7 @@
 <br /> 
 
 ### First Repeating Character
-**Problem Description: **Find the first repeating character in a string.
+**Problem Description:** Find the first repeating character in a string.
 
 <br /> 
 
