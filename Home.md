@@ -81,8 +81,8 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/rectangle-overlap.cpp)|notes|
 |Greatest Time|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/greatest-time.py)|notes|
 |Prime Numbers|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/prime-numbers.py)|notes|
-|Merge Sort|code|notes|
-|BST|code|notes|
+|Merge Sort|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/merge-sort.py)|notes|
+|BST|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/bst.py)|notes|
 |**Medium**|||
 |NxN Board Game|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/nxn-board-game.py)|notes|
 |Longest Palindrome|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/longest-palindrome.cpp)|notes|
