@@ -22,9 +22,9 @@
 1. Create a stack.
 2. Iterate through the string.
     * If the current iteration is an opening delimiter, push it onto the stack.
-    b. If the current iteration is a closing delimiter, pop a value from the stack. Verify that the popped value is the
-       corresponding opening delimiter. Continue iterating through the string if it is, otherwise the delimiters are not
-       balanced
+    * If the current iteration is a closing delimiter, pop a value from the stack. Verify that the popped value is the
+      corresponding opening delimiter. Continue iterating through the string if it is, otherwise the delimiters are not
+      balanced
 3. After iterating though the string, if the stack is empty, the delimiters are balanced, otherwise the delimiters are not
    balanced.
 
