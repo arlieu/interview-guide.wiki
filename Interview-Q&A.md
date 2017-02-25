@@ -35,7 +35,7 @@
 
 <br /> 
 
-**Example: **
+**Example:**
 
 `foobarbaz => o`
 
