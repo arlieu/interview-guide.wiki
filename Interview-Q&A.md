@@ -28,6 +28,35 @@
 3. After iterating though the string, if the stack is empty, the delimiters are balanced, otherwise the delimiters are not
    balanced.
 
+<br /> 
+
+### First Repeating Character
+**Problem Description: **Find the first repeating character in a string.
+
+<br /> 
+
+**Example: **
+
+`foobarbaz => o`
+
+<br /> 
+
+**Solution Approach:**
+
+1. Create a dictionary
+2. Iterate through the string.
+    * If the current character is not in the dictionary, add it as a key to the dictionary and initialize its
+      corresponding value to 1.
+    * If the current character is in the dictionary, increment its corresponding value.
+3. Iterate through the string again.
+    * Use the character as a key in the dictionary to find the number of occurrences of that character.
+    * If its value in the dictionary is greater than 1, return that character.
+
+<br />
+
+### Add Reversed Linked Lists
+**Problem Description:** Given two reversed linked lists, each representing one integer, add those two linked lists as if they were actual correct ordered integers and return the result as a reversed linked list.
+
 ## Medium 
 
 ## Hard
