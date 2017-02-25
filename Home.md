@@ -75,9 +75,9 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 |**Easy**|||
 |:---|:---|:---|
-|Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/balanced-delimiters.py)|notes|
-|First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/first-repeating-character.py)|notes|
-|Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/add-reversed-linked-list.py)|notes|
+|Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/balanced-delimiters.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#balanced-delimiters)|
+|First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/first-repeating-character.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#first-repeating-character)|
+|Add Reversed Linked Lists|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/add-reversed-linked-list.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#add-reversed-linked-lists)|
 |Rectangle Overlap|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/rectangle-overlap.cpp)|notes|
 |Greatest Time|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/greatest-time.py)|notes|
 |Prime Numbers|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/prime-numbers.py)|notes|
