@@ -76,7 +76,7 @@ Each node has two pointers, one to the previous node and one to the next node.
 <br/>
 
 ## FIFO
-The traditional queue policy is first in, first out (FIFO), just like a line for a service. Elements which are added to the queue more recently are accessible sooner than elements added to the queue later on. 
+The traditional queue policy is first in, first out (FIFO), just like a line for a service. Elements which are added to the queue earlier on are accessible sooner than elements added to the queue later on. 
 
 ### When to Use:
 * Need to maintain order
@@ -141,8 +141,8 @@ Similar to a standard FIFO queue, except elements are assigned priorities, and t
 
 <br/>
 
-## BST
-Ordered upon the principle that a node's left child must have a value less than the parent's value and its right child must have a value greater than the parent's value. It is common for repeated nodes to be disallowed; however, in the case of a BST which allows repeated nodes, either the left child condition or the right child condition can be modified to handle equal values. 
+## Binary Search Tree (BST)
+This type of tree may have one, two, or no children. A child is either to the left or right of a parent node. A parent's left child must have a value less than its own value, and a parent's right child must have a value greater than its own value. It is common for repeated nodes to be disallowed; however, in the case of a BST which allows repeated nodes, either the left child condition or the right child condition can be modified to handle equal values. 
 
 ### When to Use:
 * Goal of average case of log(n) for all operations
@@ -160,8 +160,8 @@ Ordered upon the principle that a node's left child must have a value less than 
 
 <br/>
 
-## AVL
-Self-balancing binary search tree in which the difference in height between left and right subtrees cannot exceed one for all nodes. If a node is inserted or deleted such that the height condition is violated, an AVL tree will reorder itself to meet its height conditions and standard BST conditions. 
+## Adelson-Velskii and Landis (AVL)
+Self-balancing BST in which the difference in height between left and right subtrees cannot exceed one for all nodes. If a node is inserted or deleted such that the height condition is violated, an AVL tree will reorder itself to meet its height conditions and standard BST conditions. 
 
 ### When to Use:
 * Lookup time is priority
@@ -181,7 +181,7 @@ Self-balancing binary search tree in which the difference in height between left
 <br/>
 
 ## Red-Black
-Self balancing binary search tree with each node being assigned a color, either red or black. It is similar to an AVL tree; however, balancing is not as rigid (the farthest leaf from the root can be up to twice as far as the nearest leaf from the root) and reorganizing the tree is done in a more efficient manner. The following are the requirements for a red-black tree:
+Self balancing BST with each node being assigned a color, either red or black. It is similar to an AVL tree; however, balancing is not as rigid (the farthest leaf from the root can be up to twice as far as the nearest leaf from the root) and reorganizing the tree is done in a more efficient manner. The following are the requirements for a red-black tree:
 
 1. Nodes are either red or black
 2. Root node is black
@@ -247,7 +247,7 @@ In **double hashing** the interval of the probe is fixed at a constant value and
 <br/>
 
 ## Separate Chaining
-Each position in the hash table contains a bucket of some sort (linked list, binary tree). Whenever a collision occurs, the value is inserted into that bucket. If multiple values are contained in a bucket and the index for that bucket is called, then that data structures find method must be invoked. Typically, only one value should be associated with each bucket, and three values at upper limit; otherwise, the average case for lookup times will approach nearer to θ(n). 
+Each position in the hash table contains a bucket of some sort (linked list, binary tree). Whenever a collision occurs, the colliding value is inserted into the corresponding bucket. If multiple values are contained in a bucket and the index for that bucket is called, then the bucket's find method must be invoked. Typically, only one value should be associated with each bucket, and three values at the upper limit; otherwise, the average case for lookup times will approach θ(n). 
 
 ### When to Use:
 * Fast look ups
