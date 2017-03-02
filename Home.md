@@ -18,7 +18,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |**[Queues](https://github.com/arlieu/interview-guide/wiki/Data-Structures#queues)**|||
 |FIFO|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/queues/FIFO.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#fifo)|
 |Deque|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/queues/deque.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#deque)|
-|Priority Queue|code|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#priority-queue)|
+|Priority Queue|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/queues/priority_queue.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#priority-queue)|
 |**[Trees](https://github.com/arlieu/interview-guide/wiki/Data-Structures#trees)**|||
 |BST|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/trees/bst.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#binary-search-tree-bst)|
 |AVL|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/trees/avl.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#adelson-velskii-and-landis-avl-tree)|
