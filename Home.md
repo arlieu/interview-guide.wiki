@@ -60,6 +60,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |:---|:---|:---|
 |Kruskal's Algorithm|code|notes|
 |Prim's Algorithm|code|notes|
+|Huffman Coding|code|notes|
 |**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#dynamic-programming)**|||
 |Bellman-Ford Algorithm|code|notes|
 |Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/dijkstra.py)|notes|
