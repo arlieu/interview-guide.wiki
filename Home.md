@@ -63,12 +63,12 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Huffman Coding|code|notes|
 |**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#dynamic-programming)**|||
 |Bellman-Ford Algorithm|code|notes|
-|Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/dijkstra.py)|notes|
-|A* Search Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/a_star_search.py)|notes|
-|**[Breadth First Search]()**|||
-|Breadth First Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/breadth_first_search/breadth_first_search.py)||
-|**[Depth First Search]()**|||
-|DepthFirst Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/depth_first_search/depth_first_search.py)||
+|Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/dijkstra.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#dijkstras-algorithm)|
+|A* Search Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/a_star_search.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#a-search-algorithm)|
+|**[Breadth First Search](https://github.com/arlieu/interview-guide/wiki/Algorithms#breadth-first-search)**|||
+|Breadth First Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/breadth_first_search/breadth_first_search.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#breadth-first-search)|
+|**[Depth First Search](https://github.com/arlieu/interview-guide/wiki/Algorithms#depth-first-search)**|||
+|Depth First Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/depth_first_search/depth_first_search.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#depth-first-search)|
 
 <br />
 
@@ -100,6 +100,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Kth Nearest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
 |Shortest Path with Obstacle Avoidance|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/shortest-path-obstacle-avoidance.py)|notes|
 ||code|notes|
+|k Most Frequent Elements|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/k-most-frequent-elements.py)|notes|
 
 ### Brain Teasers
 |**Easy**||
