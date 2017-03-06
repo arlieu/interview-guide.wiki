@@ -96,11 +96,11 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Iterative Inorder Traversal|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/iterative-inorder-tree-traversal.py)|notes|
 |Minimum Length Subarray|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/minimum-length-unsorted-subarray.py)|notes|
 |Linked List Palindrome|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/linked-list-palindrome.py)|notes|
+|k Most Frequent Elements|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/k-most-frequent-elements.py)|notes|
 |**Hard**|||
 |Kth Nearest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
 |Shortest Path with Obstacle Avoidance|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/shortest-path-obstacle-avoidance.py)|notes|
 ||code|notes|
-|k Most Frequent Elements|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/medium/k-most-frequent-elements.py)|notes|
 
 ### Brain Teasers
 |**Easy**||
