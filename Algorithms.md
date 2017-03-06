@@ -225,7 +225,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 
 <br/>
 
-## A* Search Algorithm
+### A* Search Algorithm
 
 **When to Use:**
 
