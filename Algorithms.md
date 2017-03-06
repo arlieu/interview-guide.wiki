@@ -215,7 +215,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 
 <br/>
 
-## Breadth First Search
+### Dijkstra's Algorithm
 
 **When to Use:**
 
@@ -224,6 +224,26 @@ Each significant position of an element is assigned an integer key. Starting wit
 **Complexity:**
 
 <br/>
+
+## A* Search Algorithm
+
+**When to Use:**
+
+*
+
+**Complexity:**
+
+<br/>
+
+## Breadth First Search
+
+**When to Use:**
+
+*
+
+**Complexity:**
+
+<br />
 
 ## Depth First Search
 
