@@ -65,6 +65,10 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Bellman-Ford Algorithm|code|notes|
 |Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/dijkstra.py)|notes|
 |A* Search Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/a_star_search.py)|notes|
+|**[Breadth First Search]()**|||
+|Breadth First Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/breadth_first_search/breadth_first_search.py)||
+|**[Depth First Search]()**|||
+|DepthFirst Search|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/depth_first_search/depth_first_search.py)||
 
 <br />
 
