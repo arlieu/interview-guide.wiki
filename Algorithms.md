@@ -214,3 +214,21 @@ Each significant position of an element is assigned an integer key. Starting wit
 **Complexity:**
 
 <br/>
+
+## Breadth First Search
+
+**When to Use:**
+
+*
+
+**Complexity:**
+
+<br/>
+
+## Depth First Search
+
+**When to Use:**
+
+*
+
+**Complexity:**
