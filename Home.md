@@ -62,7 +62,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |Prim's Algorithm|code|notes|
 |Huffman Coding|code|notes|
 |**[Dynamic Programming](https://github.com/arlieu/interview-guide/wiki/Algorithms#dynamic-programming)**|||
-|Bellman-Ford Algorithm|code|notes|
+|Bellman-Ford Algorithm|code|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bellman-ford-algorithm)|
 |Dijkstra's Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/dijkstra.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#dijkstras-algorithm)|
 |A* Search Algorithm|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/graphing/dynamic_programming/a_star_search.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#a-search-algorithm)|
 |**[Breadth First Search](https://github.com/arlieu/interview-guide/wiki/Algorithms#breadth-first-search)**|||
