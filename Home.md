@@ -38,7 +38,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Sorting 
 
-|**[Bubblesorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)**|||
+|**[Bubblesorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)**| | |
 |:---|:---|:---|
 |Bubblesort|[code](https://github.com/arlieu/interview-guide/blob/master/algorithms/sorting/bubble/bubblesort.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Algorithms#bubblesorts)|
 |**[Simple Sorts](https://github.com/arlieu/interview-guide/wiki/Algorithms#simple-sorts)**|||
@@ -55,7 +55,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Graphing
 
-|**[Greedy](https://github.com/arlieu/interview-guide/wiki/Algorithms#greedy)**|||
+|**[Greedy](https://github.com/arlieu/interview-guide/wiki/Algorithms#greedy)**| | |
 |:---|:---|:---|
 |Kruskal's Algorithm|code|notes|
 |Prim's Algorithm|code|notes|
@@ -78,7 +78,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 
 ### Coding
 
-|**Easy**|||
+|**Easy**| | |
 |:---|:---|:---|
 |Balanced Delimiters|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/balanced-delimiters.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#balanced-delimiters)|
 |First Repeating Character|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/easy/first-repeating-character.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#first-repeating-character)|
@@ -102,7 +102,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 ||code|notes|
 
 ### Brain Teasers
-|**Easy**||
+|**Easy**| |
 |:---|:--|
 |Sudoku Sub-Grid|[Problem](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#sudoku-sub-grid)|
 |10x10x10 Rubik's Cube|[Problem](https://github.com/arlieu/interview-guide/wiki/Interview-Q&A#10x10x10-rubiks-cube)|
