@@ -99,7 +99,7 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |**Hard**|||
 |Kth Nearest Point|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/kth-nearest-point.cpp)|notes|
 |Shortest Path with Obstacle Avoidance|[code](https://github.com/arlieu/interview-guide/blob/master/interview/coding/hard/shortest-path-obstacle-avoidance.py)|notes|
-||code|notes|
+| |code|notes|
 
 ### Brain Teasers
 |**Easy**| |
