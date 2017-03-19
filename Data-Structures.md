@@ -17,7 +17,7 @@ Each node has a single pointer to the next node.
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(n)|O(n)|
 |**Search**|θ(n)|O(n)|
@@ -38,7 +38,7 @@ Each node has two pointers, one to the previous node and one to the next node.
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(n)|O(n)|
 |**Search**|θ(n)|O(n)|
@@ -60,7 +60,7 @@ Each node has two pointers, one to the previous node and one to the next node.
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(n)|O(n)|
 |**Search**|θ(n)|O(n)|
@@ -85,7 +85,7 @@ The traditional queue policy is first in, first out (FIFO), just like a line for
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(n)|O(n)|
 |**Search**|θ(n)|O(n)|
@@ -105,7 +105,7 @@ Elements can be inserted and removed from both the front and back of this type o
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(n)|O(n)|
 |**Search**|θ(n)|O(n)|
@@ -125,7 +125,7 @@ Similar to a standard FIFO queue, except elements are assigned priorities, and t
 
 ### Time Complexity:
 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(1)|O(1)|
 |**Search**|θ(n)|O(n)|
@@ -151,7 +151,7 @@ This type of tree may have one, two, or no children. A child is either to the le
 * Data compression
 
 ### Time Complexity:
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(log(n))|O(n)|
 |**Search**|θ(log(n))|O(n)|
@@ -171,7 +171,7 @@ Self-balancing BST in which the difference in height between left and right subt
   * Requires rebalancing often
 
 ### Time Complexity:
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(log(n))|O(log(n))|
 |**Search**|θ(log(n))|O(log(n))|
@@ -194,7 +194,7 @@ Self balancing BST with each node being assigned a color, either red or black. I
 * Balance between fast look ups and efficient insertions and deletions
  
 ### Time Complexity: 
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|θ(log(n))|O(log(n))|
 |**Search**|θ(log(n))|O(log(n))|
@@ -237,7 +237,7 @@ In **double hashing** the interval of the probe is fixed at a constant value and
 * Ordering is not relevant
 
 ### Time Complexity:
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|N/A|N/A|
 |**Search**|θ(1)|O(n)|
@@ -258,7 +258,7 @@ Each position in the hash table contains a bucket of some sort (linked list, bin
   * Easier to implement than open addressing hash tables
 
 ### Time Complexity:
-||Average|Worst|
+| |Average|Worst|
 |:---|:---|:---|
 |**Access**|N/A|N/A|
 |**Search**|θ(1)|O(n)|
@@ -282,7 +282,7 @@ Each position in the hash table contains a bucket of some sort (linked list, bin
 
 ### Complexity:
 
-||Add Vertex|Add Edge|Remove Vertex|Remove Edge|Search|Space|
+| |Add Vertex|Add Edge|Remove Vertex|Remove Edge|Search|Space|
 |:---|:---|:---|:---|:---|:---|:---|
 |**Worst**|O(1)|O(1)|O(\|V\|)+O(\|E\|)|O(\|E\|)|O(\|V\|)|O(\|V\|)+O(\|E\|)|
 
@@ -296,6 +296,6 @@ Each position in the hash table contains a bucket of some sort (linked list, bin
 
 ### Complexity:
 
-||Add Vertex|Add Edge|Remove Vertex|Remove Edge|Search|Space|
+| |Add Vertex|Add Edge|Remove Vertex|Remove Edge|Search|Space|
 |:---|:---|:---|:---|:---|:---|:---|
 |**Worst**|O(V<sup>2</sup>)|O(1)|O(V<sup>2</sup>)|O(1)|O(1)|O(V<sup>2</sup>)|
