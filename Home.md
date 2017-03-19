@@ -11,6 +11,8 @@ This repo is my guide for interview preparation. Feel free to use it as you see 
 |[Linked Lists](https://github.com/arlieu/interview-guide/wiki/Data-Structures#linked-lists)|||
 |:---|:---|:---|
 |Singly Linked|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/linked_lists/singly_linked.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#singly-linked-list)|
+
+
 |Doubly Linked|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/linked_lists/doubly_linked.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#doubly-linked-list)|
 |**[Stacks](https://github.com/arlieu/interview-guide/wiki/Data-Structures#stacks)**|||
 |LIFO|[code](https://github.com/arlieu/interview-guide/blob/master/data_structures/stacks/LIFO.py)|[notes](https://github.com/arlieu/interview-guide/wiki/Data-Structures#stacks)|
