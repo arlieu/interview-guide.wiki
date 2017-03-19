@@ -9,7 +9,7 @@
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(n)||
 |**Average**|θ(n<sup>2</sup>)||
@@ -30,7 +30,7 @@ Each element of an unsorted array is placed in sorted order, one by one, until a
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(n)||
 |**Average**|θ(n<sup>2</sup>)||
@@ -48,7 +48,7 @@ Finds the minimum element in the array and swaps it with the current position, w
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(n<sup>2</sup>)||
 |**Average**|θ(n<sup>2</sup>)||
@@ -71,7 +71,7 @@ A stable, divide and conquer sorting algorithm. An array of size n is divided in
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(nlog(n))||
 |**Average**|θ(nlog(n))||
@@ -89,7 +89,7 @@ The most popular efficient sorting algorithm, which applies a divide and conquer
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(nlog(n))||
 |**Average**|θ(nlog(n))||
@@ -107,7 +107,7 @@ Same as an insertion sort, except the maximum value is found using a heap instea
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(nlog(n))||
 |**Average**|θ(nlog(n))||
@@ -126,7 +126,7 @@ Elements are distributed among an array of buckets, and each filled bucket is th
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(n+k)||
 |**Average**|θ(n+k)||
@@ -143,7 +143,7 @@ Each element being sorted has an associated key, and each distinct key is counte
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(n+k)||
 |**Average**|θ(n+k)||
@@ -159,7 +159,7 @@ Each significant position of an element is assigned an integer key. Starting wit
 
 **Complexity:**
 
-||Time|Space|
+| |Time|Space|
 |:---|:---|:---|
 |**Best**|Ω(nk)||
 |**Average**|θ(nk)||
